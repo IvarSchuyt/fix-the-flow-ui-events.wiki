@@ -7,4 +7,5 @@
 ![IMG-9525](https://user-images.githubusercontent.com/112855849/207374184-e075ba5d-5a74-4c25-b089-7ea9d39df6cb.jpg)
 
 # Integreren
+Ik heb mijn code gecommit naar github en het is zichtbaar op github pages.
 # Testen
