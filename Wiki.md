@@ -7,12 +7,22 @@
 
 # Uitleg interacties
 ### 1
+De kleur van de knop veranderd zodat de gebruiker weet dat hij op de knop heeft geklikt.
 ### 2
+De knop wordt groter, er is zichtbaar op de knop gedrukt.
 ### 3
+De knop draait een rondje.
 ### 4
+Leuke animatie van de knop die het scherm af valt.
 ### 5
+De borderradius van de knop verandert een beetje om minimalistisch aan te geven dat er is geklikt.
 ### 6
+De knop trilt om een notificatie aan te geven.
 ### 7
+De scale verandert op een minimalistische manier om een klik aan te geven.
 ### 8
+Om een error achtige animatie aan te geven heb ik de knop laten schudden.
 ### 9
+De knop springt omhoog op een speelse manier.
 ### 10
+De knop krijgt na het klikken een soort glans-effect.
